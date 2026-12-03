@@ -1310,6 +1310,7 @@
 
 - [lvkailin0118/Awesome-VLN-Evolution](https://github.com/lvkailin0118/Awesome-VLN-Evolution) — 视觉语言导航发展脉络、论文分类与资源汇总
 - [jonyzhang2023/awesome-embodied-vla-va-vln](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln) — 具身 AI 前沿研究汇总（VLA / VLN / 多模态学习）
+- [fendouai/awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) — 具身智能资源索引，可查找机器人导航、仿真、VLA 模型与评测基准
 - [Hub-Tian/UAVs_Meet_LLMs](https://github.com/Hub-Tian/UAVs_Meet_LLMs) — 无人机 × 大语言模型相关工作
 - [Jiaaqiliu/Awesome-VLA-Robotics](https://github.com/Jiaaqiliu/Awesome-VLA-Robotics) — 机器人领域 VLA 论文与资源
 - [TheBrainLab/Awesome-VLA-UAVs](https://github.com/TheBrainLab/Awesome-VLA-UAVs) — 面向无人机的 VLA/VLN 资源
